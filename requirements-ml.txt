@@ -1,0 +1,23 @@
+# ==============================================================================
+# Medisense (AI-HMS) — AI/ML & Clinical Model Serving Dependencies
+# Python Version: >= 3.12, < 3.13 (Target: Python 3.12.10)
+# ==============================================================================
+
+# Scientific Computing & Data Processing
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+
+# Machine Learning & Tabular Models (ML-1, ML-2A, ML-3)
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib==1.6.0
+
+# Explainability Engine (Log-Odds TreeSHAP for ML-1 and ML-2A)
+shap==0.54.1
+
+# Deep Learning Radiograph Differential (DL-1 DenseNet-121 + Grad-CAM)
+torch>=2.2.0
+torchvision>=0.17.0
+pillow==13.0.0
+

@@ -1,0 +1,54 @@
+# Environment & Secrets (NEVER commit real secrets or local env files)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.secret
+
+# Excluded Folders (Do not push docs, tests, scripts, or local showcases)
+docs/
+tests/
+scripts/
+backend/scripts/
+frontend/scripts/
+imported_ai_studio_showcase/
+pytest.ini
+AGENTS.md
+PROJECT.md
+
+# Python & Pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv*/
+venv/
+
+# Local Data, Mounts, Uploads & Model Artifacts
+data/
+uploads/
+F:/
+AI_HMS_DATA/
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.npy
+*.onnx
+*.xgb
+
+# Workspace Scratch / Archives / Patches
+AI_HMS_clean_release.zip
+.agents/
+.agents.prompt.bak
+scratch/
+task1.patch
+
+# Node / Next.js
+node_modules/
+.next/
+tsconfig.tsbuildinfo
